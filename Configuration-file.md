@@ -1,5 +1,7 @@
 # Location
-The configuration file for RedShift is located at: `~/.config/redshift.conf`(if the environment variable `XDG_CONFIG_HOME` is undefined) or `${XDG_CONFIG_HOME}/redshift/redshift.conf` (if `XDG_CONFIG_HOME` is defined). This file does not yet exist but can easily be created with a simple `touch` (e.g.: `touch ~/.config/redshift.conf`)
+The configuration file for Linux is located at: `~/.config/redshift.conf`(if the environment variable `XDG_CONFIG_HOME` is undefined) or `${XDG_CONFIG_HOME}/redshift/redshift.conf` (if `XDG_CONFIG_HOME` is defined). This file does not yet exist but can easily be created with a simple `touch` (e.g.: `touch ~/.config/redshift.conf`)
+
+For Windows users create a file named: `redshift` with the `.conf` extension in `%USERPROFILE%\AppData\Local\` which is also approachable as `%localappdata%`.
 
 ***
 
