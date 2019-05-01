@@ -99,3 +99,15 @@ screen=0
 ***
 
 * All `day`/`dusk`/`night`/`dawn` pairs are meant to be used as a pair.
+
+***
+
+# Example
+Not every option is required and you can cherry-pick which options you'd want changed from default, for instance; changing the way Redshift sets it's location:
+```
+[redshift]
+location-provider=manual
+[manual]
+lon=60
+lat=6
+```
