@@ -1,2 +1,2 @@
 # (*)
-All `day`/`dusk`/`night`/`dawn` pairs are meant to be used as a pair.
+All `high`/`day`/`dusk`/`low`/`night`/`dawn` pairs are meant to be used as a pair.
