@@ -1,0 +1,1 @@
+Please follow [these instructions](https://konfekt.github.io/blog/2023/03/07/dim-screens-redshift)
